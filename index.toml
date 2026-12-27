@@ -5,6 +5,11 @@ file = "README.md"
 hash = "2a3446e6bcb97406905b999499fc6efa8e4595a5e45b548d0db03ace6282f401"
 
 [[files]]
+file = "mods/appleskin.pw.toml"
+hash = "ff675667f4c6924a9eaebc42dc2df5306dc5e8b005e931d9d8b73cebad67d5eb"
+metafile = true
+
+[[files]]
 file = "mods/fabric-api.pw.toml"
 hash = "bcc2fee71fdfe0d65c32796092ad7874d2cec86583a2e69f9785a17ca0df9765"
 metafile = true
@@ -27,9 +32,4 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "9d08adfca3cc3b396cf3492b07f83e01b4eeb704081d5b46904a64e0da80165d"
-metafile = true
-
-[[files]]
-file = "mods/voxy.pw.toml"
-hash = "0e46399114a5e8651ead7f92be41231fba0a077fa34a2c4b8b5aeba601165d9f"
 metafile = true
