@@ -1,0 +1,13 @@
+name = "SeeU"
+filename = "seeu-fabric-26.3-0.9.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/coyNPDey/versions/kXqF7GNP/seeu-fabric-26.3-0.9.6.jar"
+hash-format = "sha512"
+hash = "590bb0d63461e93633357ea4b5d19ef8de450364058f696891d0789babfdf3995fce2f818556a5569e9ea016a518f33901b5b1a37bc09e06788d095bb4e776a8"
+
+[update]
+[update.modrinth]
+mod-id = "coyNPDey"
+version = "kXqF7GNP"
