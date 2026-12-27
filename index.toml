@@ -3,3 +3,73 @@ hash-format = "sha256"
 [[files]]
 file = "README.md"
 hash = "2a3446e6bcb97406905b999499fc6efa8e4595a5e45b548d0db03ace6282f401"
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "83e0dd998deba82a665b4a49ed93f144cc2615d10489ce0b2ed75c96040de4f6"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "776163886f16a283c807b51dc8be1a544c90a4c7eec92a4cc435db71f339a5eb"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "bcc2fee71fdfe0d65c32796092ad7874d2cec86583a2e69f9785a17ca0df9765"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "069d81cab53c0141459ad4d70bcf3e10f17652f24cc62d3b4a0fc2cd2b700871"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "e261f22c7f691acd2d361877e7142f71060d14f3d4cac4110940137c20ce997a"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "96af9f932b4186b74202536db0b44e96f77acf71f328a453bb1d6e7cea1c21b4"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "4d3d2ad41a037af6f78e2a6c2908c4098bb0b5c03ad0d2711a0c0c6df5e7a172"
+metafile = true
+
+[[files]]
+file = "mods/seeu.pw.toml"
+hash = "5ee839e356e3b6cc4de1e0c7a55f5a01c3890744830fe47d5e040eb99edf36eb"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "9d08adfca3cc3b396cf3492b07f83e01b4eeb704081d5b46904a64e0da80165d"
+metafile = true
+
+[[files]]
+file = "mods/voxy-extra.pw.toml"
+hash = "8d19da9bb8b19f99e51224d4356ec64ba2e5df6a19df491b4e3683c7d63cae10"
+metafile = true
+
+[[files]]
+file = "mods/voxy-seam-fix.pw.toml"
+hash = "4c48454ff52901815945f4f6f277852c50784832eff5b61400be6e8564ef2812"
+metafile = true
+
+[[files]]
+file = "mods/voxy-server-side.pw.toml"
+hash = "e57101f99766a420bdbce8a7c8cec66225d11c3c88164006ca77a1c867878395"
+metafile = true
+
+[[files]]
+file = "mods/voxy-worldgen.pw.toml"
+hash = "b122c36d5a4454fb8a40bf1e6738e2ae8a68e97a2f85c3285ba839068e30dde8"
+metafile = true
+
+[[files]]
+file = "mods/voxy.pw.toml"
+hash = "0e46399114a5e8651ead7f92be41231fba0a077fa34a2c4b8b5aeba601165d9f"
+metafile = true
