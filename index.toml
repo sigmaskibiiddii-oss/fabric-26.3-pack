@@ -118,8 +118,3 @@ metafile = true
 file = "mods/yacl.pw.toml"
 hash = "b8cf7111acc042453d826d6fa7725813ac32b65e7b1d026741323387023159a6"
 metafile = true
-
-[[files]]
-file = "mods/zoomify.pw.toml"
-hash = "4fa27db712e72f48716f02f00752fa3f34ab0305690f81ed8c241f3f829daeee"
-metafile = true
